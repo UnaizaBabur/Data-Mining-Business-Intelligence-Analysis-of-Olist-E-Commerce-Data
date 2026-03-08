@@ -1,0 +1,2 @@
+# Data-Mining-Business-Intelligence-Analysis-of-Olist-E-Commerce-Data
+This includes Association Rule Mining, K-Means Clustering, and Classification—to the Olist Brazilian E-Commerce dataset. It explores customer purchasing patterns, segments users based on RFM metrics, and predicts delivery satisfaction. The analysis provides actionable business intelligence to optimize logistics and marketing strategies.
